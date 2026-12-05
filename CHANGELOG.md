@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.7] — 2026-12-05
+
+v6 crop-level review — what full-frame checks missed, crops exposed:
+
+- Density registration gains unit specification: count and distribution were right, but the bangles came out as seven thick rings instead of fifteen-plus thin wires.
+- Body paint locks a third item: composition mode (filled forms vs. outline work and their ratio) — v6 overshot from coarse leaves to pure line fronds; the original is filled forms with fine silver outlining.
+- Pattern audit gains color-layer composition: how many color layers the pattern has and what each layer does (the original has four; v6 flattened to two).
+
 ## [1.3.6] — 2026-12-05
 
 v6 two-route field review of the teal-pattern portrait:
