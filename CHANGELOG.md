@@ -25,6 +25,16 @@ Learned from the winning prompts of the owner's X "Daily Recreation Challenge" (
 - §2.5 acceptance gains a §1.19 checklist item.
 - Deliberately NOT absorbed: writing percentage coordinates into the prompt itself (the 88% coordinate-lock entry does this throughout) — it conflicts with the mode-91 rule that measurements stay in the audit layer; logged as an open A/B variable in `references/absorbed-challenge-winners-20261205.md`.
 
+## [1.3.5] — 2026-12-05
+
+v5 field review of the teal-pattern portrait — the geometry locks held; five registration dimensions were still missing:
+
+- Density now registers three things: amount, distribution span, and rhythm against the carrier (bangles written as merely "dense" fused into a solid metal cuff).
+- Pattern audit gains a fifth item: growth mode (organic vine flow vs. mirrored geometric repeat).
+- Scope locks must carry an area magnitude, not just a body-part name (the sheer zone still spread).
+- Cut-outs are negative-space elements: counted, positioned, and closed with "only N", with a matching Negative entry.
+- Body paint additionally locks line weight and two-color allocation.
+
 ## [1.3.2] — 2026-12-05
 
 Field lessons from a side-by-side audit of the teal-pattern portrait (original vs. generated):
