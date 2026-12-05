@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.1] — 2026-12-05
+
+- README: the Chinese section is now a full mirror of the English one (rationale, feature table, quick start, repository structure, method diagram, contributing, license, credits).
+
 ## [1.1.0] — 2026-12-05
 
 - `SKILL.md` gains standard agent-skill YAML frontmatter (`name` / `description`), so skill loaders can discover and auto-trigger it; insider shorthand normalized for public readers.
