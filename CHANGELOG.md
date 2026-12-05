@@ -6,7 +6,11 @@
 - **MINOR（中改版，x.Y.0）**：新增协议/章节/审计维度，或纪律的新增、废止与反转（如新增 §1.19–§1.21、废止字符上限）。
 - **PATCH（小改版，x.y.Z）**：既有条款的增补与修订、失败案例新增、措辞与参数修正。
 
-本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。
+本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
+
+## [1.3.10] — 2026-12-05
+
+- Versioning rule completed: tag/Release policy added, missing tags v1.3.2–v1.3.8 backfilled, and a pointer to the rule added at the head of §1.18 in the skill body.
 
 ## [1.3.9] — 2026-12-05
 
