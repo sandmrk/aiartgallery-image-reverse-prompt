@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.2] — 2026-12-05
+
+Field lessons from a side-by-side audit of the teal-pattern portrait (original vs. generated):
+
+- Pattern audit added to garment engineering (motif system / scale / repeat mode / zoning) — a generic "baroque pattern" defaults to damask wallpaper.
+- Finger-by-finger gesture registration + geometric orientation locks for signature limbs — "fingers extended" alone reads as pointing.
+- Attribute scope locks + body-paint locks (§1.6.7): local attributes must carry scope ("only the upper-arm panels are sheer"), and body paint must lock pigment color, surface quality and layout — unqualified "body paint" defaults to a black tattoo.
+- Case logged in `references/failure-cases.md`.
+
 ## [1.3.1] — 2026-12-05
 
 - Removed the ≤3000-character cap on mode-91 prompts (owner's call): prompts are written at full extraction depth, never trimmed for length.
