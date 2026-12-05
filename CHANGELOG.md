@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.3.1] — 2026-12-05
+
+- Removed the ≤3000-character cap on mode-91 prompts (owner's call): prompts are written at full extraction depth, never trimmed for length.
+
 ## [1.3.0] — 2026-12-05
 
 Complete expert review integrated (the first transfer was truncated at §7; the full text added the color/CG details, the five-dimension acceptance model, and the system-level protocols).
