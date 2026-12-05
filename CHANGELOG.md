@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.6] — 2026-12-05
+
+v6 two-route field review of the teal-pattern portrait:
+
+- Negative-only prohibitions fail for decorative openings: "no shoulder cut-out" did not stop an extra shoulder cut-out on either route. Cut-out closure must be a positive continuity sentence (solid, unbroken upper-arm fabric; skin shows only at the elbows).
+- Same-prompt cross-route comparison: Sparkles landed 4 of 5 new registrations; Imagifly (route recovered) ran the same prompt but weaker across the board — pattern back to mirrored damask, heavier paint, larger sheer panels, greyer tone. For long bracket prompts of this family, Sparkles executes a tier stronger; the line's final is the Sparkles v6.
+
 ## [1.3.5] — 2026-12-05
 
 v5 field review of the teal-pattern portrait — the geometry locks held; five registration dimensions were still missing:
