@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.3] — 2026-12-05
+
+Learned from the winning prompts of the owner's X "Daily Recreation Challenge" (7 rounds, Nov 20 – Dec 5; winners scored 88–92% on blind text-only recreation):
+
+- §1.19 added — four rules absorbed as supplements (the six-layer structure and mode-91 format remain canonical):
+  1. **Priority tiers + closing geometry lock** — mark 2–3 constraint blocks as top priority; end the prompt with a short paragraph that restates geometry only, before the Negative.
+  2. **Same motif, separate systems** — when one motif appears in multiple places or one garment carries multiple pattern/material systems, register each instance with its own material, scale and scope ("same design vocabulary, independent materials"); a single summary phrase gets merged by the model (damask-wallpaper failure).
+  3. **Joint-by-joint pose registration** — every limb gets direction, end position against a reference object, and end state (fingers individually or grouped); summary words like "extended" read as pointing.
+  4. **Density up front** — density/quantity words for key ornamentation live in the subject block, never sunk into trailing qualifiers.
+- §2.5 acceptance gains a §1.19 checklist item.
+- Deliberately NOT absorbed: writing percentage coordinates into the prompt itself (the 88% coordinate-lock entry does this throughout) — it conflicts with the mode-91 rule that measurements stay in the audit layer; logged as an open A/B variable in `references/absorbed-challenge-winners-20261205.md`.
+
 ## [1.3.2] — 2026-12-05
 
 Field lessons from a side-by-side audit of the teal-pattern portrait (original vs. generated):
