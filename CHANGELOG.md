@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.2.0] — 2026-12-05
+
+External expert-panel review integrated (panel score 82/100; core critique: strong on "what is in the image", weaker on "why it renders this way and how to reproduce it exactly").
+
+- §1.9 Photography optics & imaging: medium-route verdict first (real photo / composite / 3D / painting), lens imaging traits (never decorative focal lengths), camera-distance pair, exposure & dynamic range, light-source size & distance, color science, post-processing audit (filter vs. post vs. real scattering).
+- §1.10 Design language & painting technique: silhouette language, shape language, garment structural engineering + historical-form double audit, brushwork audit.
+- §1.11 Layout & visual communication (standalone protocol): visual hierarchy, grid & space (identify the real structure first — no forced rule-of-thirds), type & lettering audit, brand visual language.
+- §1.12 Concept design: character / prop / environment design logic with fact-vs-inference separation, material design table, asset manufacturability.
+- §1.13 Narrative audit + three-tier evidence marking (fact / implication / inference) as a skill-wide rule; inferences never enter the prompt as facts.
+- §2.5 Quantitative cross-checks: brightness-distribution table, subject bbox deviation, key-color distance — alarms with provisional thresholds, not hard gates.
+- `references/absorbed-expert-review-20261205.md`: the item-by-item adoption record.
+
 ## [1.1.1] — 2026-12-05
 
 - README: the Chinese section is now a full mirror of the English one (rationale, feature table, quick start, repository structure, method diagram, contributing, license, credits).

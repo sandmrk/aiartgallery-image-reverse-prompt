@@ -69,6 +69,17 @@ summary line → →→→→→(+ one-line hex palette) →→ `Negative:` one 
 ### 9. Reverse verification
 After generation, compare result vs. original layer by layer. First check the five non-negotiable features; then find the 2–3 variables with the largest deviation and change only those, one variable per iteration.
 
+## v1.2.0 additions — expert-panel protocols
+
+An external expert panel (82/100) found the method strong on *what is in the image* and weaker on *why it renders this way*. Five protocols were added:
+
+- **Photography optics & imaging (§1.9)** — medium-route verdict first (real photo / composite / 3D / painting never share one explanation); lens imaging traits read from perspective and bokeh behavior, never decorative focal-length claims; the camera-distance pair (subject distance drives perspective more than focal length); exposure & dynamic-range audit; light-source apparent size, distance and falloff; color science beyond hex (white balance, per-band tint, skin/environment separation, cross-contamination); post-processing audit that separates lens filter, post effect and real scattering.
+- **Design language & painting technique (§1.10)** — silhouette language (outer contour, inner negative shapes, curve/straight ratio), shape language (circle/square/triangle composition, analysis only — never an emotion table), garment structural engineering plus a historical-form double audit, and a brushwork audit for painted media (line work, stroke, color blocking, where realism stops and summarization begins).
+- **Layout & visual communication (§1.11)** — visual hierarchy (first/second/third focal points, reading order), grid & space (identify the real structure first; never force rule-of-thirds or golden ratio onto a picture that doesn't have it), type & lettering audit for images with text, brand visual language for series and promo work.
+- **Concept design (§1.12)** — character, prop and environment design logic, with observable facts and design inferences kept in separate columns; a material design table (each material analyzed *as it behaves under this light*); asset manufacturability for turnaround work.
+- **Narrative audit & evidence tiers (§1.13)** — what happens in the frame, subject–environment relation, visual guidance, plot implication, and why this instant was chosen — all conclusions marked **fact / implication / inference**. Only facts enter the prompt; the still-frame emotion evidence rule is untouched.
+- **Quantitative cross-checks (§2.5)** — brightness-distribution table (mean/median/near-white/near-black, original vs. result), key-subject bounding-box deviation, key-color sampling distance. Alarms with provisional thresholds — deliberately not hard gates until calibrated on real batches.
+
 ## What this method refuses to do
 - Guess: unreadable text, unidentifiable brands/places/eras are marked undetermined, never invented
 - Leak measurements into prompt wording
