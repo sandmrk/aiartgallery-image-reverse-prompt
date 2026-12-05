@@ -9,6 +9,13 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [1.5.0] — 2026-12-06
+
+- New route discipline (§1.17, owner's order): prompts fed through the Imagifly / gpt-image sunburst route are compiled as narrative prose, never as mode-91 bracket-format long prompts — that route has a record of wholesale 400 rejections of bracket long prompts (Qingjin v4, 2026-12-05). The narrative compile must carry the identical lock set (inline coordinates, count locks, joint-by-joint pose, palette hex, geometry restatement, Negative, Signature); mode-91 remains the analysis/archive master and the feed format for other routes. Field note kept honest: on the Dunhuang job the bracket version ran fine once and the rejected submission was an older prose draft — the rule stands as the owner's standing call, with the mixed evidence recorded in failure case 11.
+- Five-dimension audit: eye-line/gaze direction and forehead-ornament shape judgments from a thumbnail are void — both require an enlarged face crop before writing (Dunhuang v1 misread a downcast gaze as direct-to-camera and a flame-shaped huadian as a dot).
+- §1.16: verify which submission a route error belongs to before classifying it — a first report is a lead, not an attribution.
+- Failure case 11 (Dunhuang apsara): the six thumbnail misreads, three route execution misses (scale locks under-executed, grade adjectives under-executed, prop size needs a real-world comparator), and the misattribution incident.
+
 ## [1.4.3] — 2026-12-05
 
 - Carry rule adopted (owner's order): no version component reaches two digits — a PATCH count of 10 rolls into MINOR. The four releases published past the old limit are renumbered: 1.3.10 → 1.4.0, 1.3.11 → 1.4.1, 1.3.12 → 1.4.2, 1.3.13 → 1.4.3. Alias tags v1.4.0–v1.4.2 point at the same commits as the old tags (kept for traceability); this entry is the renumbering record, and the rule text is updated in the preamble above and in §1.18 of the skill body.
