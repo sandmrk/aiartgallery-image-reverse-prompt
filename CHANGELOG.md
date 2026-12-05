@@ -5,8 +5,13 @@
 - **MAJOR（大改版，X.0.0）**：输出格式或正本骨架变更——输出格式换代、六层结构重构、交付物构成变化；老词按新规矩需要重写。
 - **MINOR（中改版，x.Y.0）**：新增协议/章节/审计维度，或纪律的新增、废止与反转（如新增 §1.19–§1.21、废止字符上限）。
 - **PATCH（小改版，x.y.Z）**：既有条款的增补与修订、失败案例新增、措辞与参数修正。
+- **进位规则**：任一段数字满 10 即进位——PATCH 到 10 进 MINOR（1.3.10 直接记 1.4.0），MINOR 满 10 进 MAJOR；版本号里不出现两位数段。
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
+
+## [1.4.3] — 2026-12-05
+
+- Carry rule adopted (owner's order): no version component reaches two digits — a PATCH count of 10 rolls into MINOR. The four releases published past the old limit are renumbered: 1.3.10 → 1.4.0, 1.3.11 → 1.4.1, 1.3.12 → 1.4.2, 1.3.13 → 1.4.3. Alias tags v1.4.0–v1.4.2 point at the same commits as the old tags (kept for traceability); this entry is the renumbering record, and the rule text is updated in the preamble above and in §1.18 of the skill body.
 
 ## [1.3.13] — 2026-12-05
 
