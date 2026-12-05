@@ -32,4 +32,3 @@ Negative 追加：`harsh contrast, oversharpened, plastic CGI look, flat game re
 
 ## 实证样本（2026-11-13，Imagifly gpt-image-2，每版 3 分）
 - v1 清版 `imagifly_cyber_gufeng_cli_v1.png` → v2 浓版 `imagifly_cyber_gufeng_cli_v2_mj.png`（MJ＋结构）→ v3 定版 `imagifly_cyber_gufeng_cli_v3_blend.png`（双参考调和＋柔雾）
-- 词正本：`imagifly_cyber_gufeng_prompt_v2_mj.txt`、`imagifly_cyber_gufeng_prompt_v3_blend.txt`（~/workspace/your_files/）

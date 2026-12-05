@@ -13,7 +13,7 @@
 7. ****：光源逻辑、光在脸上的分割、背景明暗分布 + `Palette:` 一行 hex 色板（6–8 色，命名+色值）
 8. ****：风格定位、材质三件（皮肤/发丝/布料各一句）、锐度落点、雾化/空气一句
 9. **Negative:** 一行名词清单，按片取用：second person, drawn weapon, readable text, watermark, logo, anime, cartoon, oversaturated, plastic skin, extra limbs, centered, full-body, focused background
-10. **Signature:** `Add the exact watermark "AI art gallery | @sandmrk" at the bottom center. Montserrat Regular, pure white, slightly expanded letter spacing (+1.5px), medium-small size (2% of image height), maximum 25% image width, positioned 10% above the bottom edge. Crisp, elegant, consistent typography. No shadow, outline, glow or background.`（2026-11-02 用户改版全文，覆盖此前 "small white Montserrat bottom center" 简版：新增字距 +1.5px、字高 2% 图高、最大宽 25% 图宽、距底 10% 图高、明确无阴影/描边/发光/背景。字体 Montserrat 系 2026-10-30 拍板，对照图 `~/workspace/user/files/watermark_font_options.png`。本机 PIL 烧字同步执行此规格：纯白无阴影，字高=图高×2%，超 25% 图宽时等比缩小，基线距底 10% 图高，逐字 +1.5px 字距排版。GPT Image 文字渲染已实测可用、字形无走样，见 SKILL.md GPT 专项知识；长文字仍有走样风险）
+10. **Signature:** `Add the exact watermark "AI art gallery | @sandmrk" at the bottom center. Montserrat Regular, pure white, slightly expanded letter spacing (+1.5px), medium-small size (2% of image height), maximum 25% image width, positioned 10% above the bottom edge. Crisp, elegant, consistent typography. No shadow, outline, glow or background.`（水印规格定版：Montserrat Regular、字距 +1.5px、字高 2% 图高、最大宽 25% 图宽、距底 10% 图高、无阴影/描边/发光/背景。本地烧字与模型渲染均按此规格；长文字仍有走样风险，重要成品建议本地烧字）
 11. **声明行已取消（2026-11-12 用户令去掉并固化）**：不再在代码块末尾加 `This is a reverse-engineered prompt; ...` 解释句；代码块以 Signature 行收尾。
 
 写法：全段电报式短句、名词短语为主，不写叙事长句、不编画外故事；坐标只进 Composition（Character 段可重述关键落点）；全词 **≤3000 字符**。

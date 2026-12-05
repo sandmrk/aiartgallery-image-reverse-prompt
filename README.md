@@ -1,39 +1,120 @@
 # aiartgallery-image-reverse-prompt
 
-**AI art gallery | @sandmrk** 的图片反推提示词技能仓库。
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Skill](https://img.shields.io/badge/Format-Agent%20Skill-blue)](#quick-start)
+[![Stars](https://img.shields.io/github/stars/sandmrk/aiartgallery-image-reverse-prompt?style=social)](https://github.com/sandmrk/aiartgallery-image-reverse-prompt/stargazers)
 
-给一张参考图，反推出一份能直接拿去生图的完整提示词——不是「描述这张图」，而是把图拆开量过、再按生成端的脾气重新组装：构图几何、姿态解剖、人物造型、光色结构、材质渲染、景深空气，六层逐项落词。
+**Turn any reference image into a production-ready generation prompt — measured, not guessed.**
 
-## 这套方法包含什么
+Give your AI agent one reference image. It returns a complete, copy-paste-ready prompt that *restores* the original: composition geometry, pose anatomy, styling, light & color structure, material rendering logic, depth & atmosphere — extracted layer by layer, audited item by item, and written in the natural language image models actually respond to.
 
-- **六层结构提取**：几何坐标（关键主体边界框＋相对比例锁）→ 姿态解剖 → 人物造型 → 光色结构（色值之外连亮度/对比分布一起提取）→ 材质渲染逻辑 → 景深与空气
-- **光影复刻协议**：复刻先判光——关键受光区裁出放大读高光图，先定全图调性，再落逐项高光
-- **结构控制协议**：元素计数锁、发丝走向、遮挡分工、否定式定义、反默认脸
-- **人物五维审计**：动作 / 表情生理 / 眼神（独立成维）/ 造型 / 光影，读不出就标「看不清」，不猜
-- **风格 DNA 资产协议**：系列图建风格存档（只写风格不写主体）、禁用色清单、40 字风格种子、五个不可协商特征验收
-- **括号体输出格式（mode-91）**：紧凑括号体、Negative 一行、Signature 收尾，全词 ≤3000 字符
+> Reverse engineering is **restoration**. The goal is not to "describe" a picture — it is to rebuild it.
 
-## 仓库结构
-
-```
-SKILL.md                     技能正本：完整工作流与全部纪律
-references/
-  bracket-format-mode91.md   输出格式正本（括号体 mode-91）
-  portrait-craft-checklist.md 人像写词与验收清单
-  china-dynasty-style-guide.md 中国朝代风格指南（古风图先定朝代）
-  recreation-meta-prompt.md  复刻元提示词
-  mj-tone-preset.md          MJ 基调预设
-  absorbed-prompt-craft-20261113.md  外部方法吸收记录（提示词工艺）
-  absorbed-lunarxuan-20261101.md     外部方法吸收记录（LunarXuan 反推法）
-  absorbed-her-pack-20261205.md      外部方法吸收记录（另一条反推专线技能包：三层前置/投影签名/静帧情绪证据等）
-  pose-composition-bank.md   姿态构图词库（编号姿态＋中英对照，按图取用）
-  dynasty-light-bank.md      朝代光照与渲染词库（光型色温＋唐宋秦光气质）
-```
-
-## 使用
-
-把 `SKILL.md` 与 `references/` 一起交给你的 AI 助手（或放进它的技能目录），再给它一张参考图即可。成品提示词默认面向 GPT Image 类模型，英文撰写、自然文风——量测做在内部，词面不露数字与坐标。
+[中文说明 ↓](#中文说明)
 
 ---
 
-*AI art gallery | @sandmrk — 方法在实战中迭代：每条纪律背后都是一次真实翻车或一次用户纠正。*
+## Why this skill exists
+
+Most "image to prompt" tools caption what they see. The result looks vaguely similar and fails on everything that made the original work: the exact light, the proportions, the one prop that must not multiply, the shadow shape that betrays the light source.
+
+This skill was built the other way around — as a **forensic workflow** hardened over hundreds of real recreations:
+
+- **Measure first.** Every key subject gets a bounding box and a relative-scale lock. Proportions come from neutral frames, never from bent, mid-motion poses.
+- **Light before content.** A dedicated lighting protocol reads the highlight map of key lit areas before a single style word is written.
+- **Count, don't adjective.** Props, background elements and shadows are written as exact counts and shapes — models multiply whatever you leave vague.
+- **Style is an asset.** For series work, style is extracted once into a Style DNA record (palette, light, texture, forbidden colors, a ~40-character style seed) and reused, so a series doesn't drift image by image.
+- **Verify or it didn't happen.** Generated results are compared layer by layer against the original; the five non-negotiable style features are checked first.
+
+Every rule in this repository exists because something once went wrong without it.
+
+## Features
+
+| Module | What it does |
+|---|---|
+| **Six-layer extraction** | Geometry → pose anatomy → styling → light & color → material rendering → depth & air |
+| **Five-dimension character audit** | Action / facial physiology / bearing / gaze (its own dimension) / emotion — with evidence rules (no visible tear, no "crying") |
+| **Lighting protocol** | Highlight-map reading, whole-frame tonality first, shadow shape as the light source's signature |
+| **Structure control** | Element count locks, hair-flow mapping, occlusion assignment, definition by negation, anti-default-face |
+| **Style DNA protocol** | Series style archive, forbidden-color list, 40-char style seed, five non-negotiable features check |
+| **mode-91 output format** | Compact bracket format, ≤3000 characters, natural wording — measurements stay inside the workflow, never leak into the prompt as coordinates |
+| **Front-loaded constraints** | Composition lock → static lock (background / prop counts / shadow shape) → subject & texture. Constraints buried at the end are treated as footnotes |
+| **Reference banks** | Numbered pose & composition bank, dynasty lighting bank (Tang / Song / Qin light character), portrait checklist, dynasty style guide |
+
+## Quick start
+
+**Claude Code / agent skills**
+
+```bash
+git clone https://github.com/sandmrk/aiartgallery-image-reverse-prompt.git ~/.claude/skills/aiartgallery-image-reverse-prompt
+```
+
+Then give the agent a reference image and ask for a recreation prompt.
+
+**Any other agent or chat model**
+
+Attach `SKILL.md` (plus the files under `references/` it points to) as context, then send your reference image.
+
+**Output** — one code block, ready to paste into GPT Image / your generator of choice:
+
+1. The full prompt (bracket format, English, natural wording)
+2. A one-line Negative
+3. A Signature line (optional watermark spec — replace with your own or delete)
+
+See [`examples/`](examples/) for a complete worked example.
+
+## Repository structure
+
+```
+SKILL.md                          The skill itself: full workflow & every rule
+references/
+  bracket-format-mode91.md        Output format spec (compact bracket体, mode-91)
+  portrait-craft-checklist.md     Portrait writing & acceptance checklist
+  china-dynasty-style-guide.md    Dynasty styling guide (date the era before you write)
+  recreation-meta-prompt.md       Recreation meta-prompt
+  mj-tone-preset.md               MJ tone presets
+  pose-composition-bank.md        Pose & composition bank (numbered, CN/EN)
+  dynasty-light-bank.md           Dynasty lighting & rendering bank
+  absorbed-*.md                   Absorption records: what was learned from other
+                                  methods, what was taken, what was rejected and why
+examples/
+  night-market-swordswoman.md     A complete worked example
+```
+
+## Method at a glance
+
+```
+reference image
+   │
+   ├─ 0. Visual core sentence — what makes this image itself
+   ├─ 1. Element audit (nothing enters the prompt unaudited)
+   ├─ 2. Five-dimension character audit (if a person is present)
+   ├─ 3. Six-layer extraction (geometry → depth & air)
+   ├─ 4. Lighting protocol + Style DNA (series work)
+   ├─ 5. Prompt writing — constraints front-loaded, natural wording
+   └─ 6. Reverse verification — layer-by-layer comparison after generation
+```
+
+## 中文说明
+
+**AI art gallery | @sandmrk** 的图片反推提示词技能，公开版。
+
+给一张参考图，反推出一份能直接拿去生图的完整提示词。核心理念：**复刻就是还原原图**——不是描述它长什么样，而是把它拆开量过、再按生成端的脾气重新组装。
+
+方法栈：六层结构提取（几何→姿态→造型→光色→材质→景深）、人物五维审计、光影复刻协议（先判光）、结构控制协议（计数锁/遮挡分工/否定式定义）、风格 DNA 资产协议（系列图风格存档＋禁用色＋40 字风格种子）、mode-91 括号体输出格式（≤3000 字符，自然文风，量测只做在内部、词面不露坐标）。
+
+用法：克隆到你的 Agent 技能目录，或把 `SKILL.md` 与 `references/` 作为上下文喂给任意模型，再给它一张参考图即可。完整范例见 `examples/`。
+
+本仓库的每一条纪律都来自真实复刻中的翻车与修正——`references/absorbed-*.md` 记录了我们从其他方法里吸收了什么、拒绝了什么、为什么。
+
+## Contributing
+
+Issues and pull requests are welcome — especially new failure cases. If a rule failed you, open an issue with the reference image description, the prompt, and what went wrong; failure cases are how this skill grows.
+
+## License
+
+[MIT](LICENSE) — use it, fork it, ship it. Attribution appreciated, not required.
+
+## Credits
+
+Built and maintained by **AI art gallery | @sandmrk**, from the production workflow behind the gallery's daily recreations.

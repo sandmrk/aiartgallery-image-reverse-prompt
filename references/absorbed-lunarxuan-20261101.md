@@ -1,6 +1,6 @@
 # 学入：LunarXuan/image-prompt-reverse 吸收点（2026-11-01）
 
-来源：GitHub 仓库 LunarXuan/image-prompt-reverse（SKILL.md + analysis-framework / category-guides / illustration-style 三份 references），2026-11-01 克隆研读于 `~/workspace/study/image-prompt-reverse/`。用户定调：**在自有体系基础上吸收，不照搬**。以下均为消化改写后的自有条目；未吸收部分及理由见文末。
+来源：GitHub 仓库 LunarXuan/image-prompt-reverse（SKILL.md + analysis-framework / category-guides / illustration-style 三份 references），2026-11-01 研读。用户定调：**在自有体系基础上吸收，不照搬**。以下均为消化改写后的自有条目；未吸收部分及理由见文末。
 
 自有体系已有、不重复吸收的：抽象词转条件句（=他的「抽象词须用具体视觉元素解释」）、不编造参数（焦距/比例无据不写）、元素审计、六层结构、五维审计。
 

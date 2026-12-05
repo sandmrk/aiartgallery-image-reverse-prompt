@@ -1,0 +1,11 @@
+# Changelog
+
+## [1.0.0] — 2026-12-05
+
+Initial public release.
+
+- `SKILL.md`: the complete image reverse-prompt workflow — six-layer extraction, five-dimension character audit, lighting protocol (§1.5), structure control protocol (§1.6), Style DNA asset protocol (§1.7), peer-pack additions (§1.8: front-loaded constraints, shadow-shape light signature, still-frame emotion evidence, prop-split rule, itemized corrections, landscape realism).
+- `references/`: mode-91 bracket format spec, portrait craft checklist, China dynasty style guide, recreation meta-prompt, MJ tone presets, pose & composition bank, dynasty lighting bank, and the absorption records documenting what was learned from other methods — and what was deliberately not taken.
+- `examples/`: one complete worked example (night-market swordswoman).
+
+The method is maintained from a live production workflow; rules are added when a real recreation fails without them.

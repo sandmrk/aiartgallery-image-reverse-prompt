@@ -1,6 +1,6 @@
 # 吸收记录 · 她的图片反推技能包（2026-12-05 用户转来整合）
 
-来源两份：①技能包 zip（另一条「反推图片提示词」专线的全量手册/工作流 v1/风格 DNA 提取法/范例/模板/自查清单）；②image-reverse-engineering 完整版单文件（SKILL＋5 references）。原件存 `~/workspace/study/image-reverse-her-20261205/` 与 `~/workspace/user/files/__________1_55xo.md`。
+来源两份：①技能包 zip（另一条「反推图片提示词」专线的全量手册/工作流 v1/风格 DNA 提取法/范例/模板/自查清单）；②image-reverse-engineering 完整版单文件（SKILL＋5 references）。原件由维护者留存备查。
 
 **同源说明**：②与本机体系高度同源（六层结构、五维审计、mode-91、LunarXuan 吸收点几乎逐项对应，Signature 亦为本机品牌水印），且是较旧快照——其 mode-91 仍内联坐标百分比、仍带结尾声明行，两点均已被本机现行规矩废止（2026-11-15 自然文风、2026-11-12 取消声明行），不回吸。真增量主要在①，条目如下。
 
