@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.3.0] — 2026-12-05
+
+Complete expert review integrated (the first transfer was truncated at §7; the full text added the color/CG details, the five-dimension acceptance model, and the system-level protocols).
+
+- Color science rewritten to the full text: four-layer color structure (global / regional / subject / material) with the ten-relation checklist.
+- §1.9.8 CG rendering-pipeline audit (PBR attributes), gated on the medium verdict — never applied to real photographs.
+- Evidence tiers upgraded to E1–E4 (directly visible / measured / professional inference / aesthetic reading); prompts build on E1–E2 only.
+- §1.14 Constraint arbitration by task type (faithful recreation / identity consistency / style transfer / local edit — each with its own priority order).
+- §1.15 Dynamic module scheduling by medium and task.
+- §1.16 Two engines (forensics vs. reconstruction): errors are classified before fixing; three reconstruction paths (text-only / reference-conditioned / partitioned rebuild).
+- §1.17 Per-model adaptation protocol (skeleton; GPT is the proven path, others marked unverified).
+- §1.18 Failure-case database + A/B protocol; `references/failure-cases.md` seeded with five historical cases.
+- §2.5 acceptance upgraded to five similarity dimensions + 100-point record + critical-structure veto gates.
+
 ## [1.2.0] — 2026-12-05
 
 External expert-panel review integrated (panel score 82/100; core critique: strong on "what is in the image", weaker on "why it renders this way and how to reproduce it exactly").
