@@ -8,6 +8,10 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [1.3.11] — 2026-12-05
+
+- §2.5 color dimension gains a mandatory measured cross-check ("tone trio"): luminance distribution (mean gap >8 alarms; median and near-white/near-black read together), color temperature as channel-mean R/B ratio (gap >0.25 fails), and mean saturation (gap >15 fails). Any breach fails the color dimension — fix by post color-matching first, re-prompt only if that does not converge; eyeball-only tone approval is banned. Field case: the red-garden v2 passed six structural checks while all three numbers were off (117.4 / 2.56 / 108 vs the original's 107.5 / 1.83 / 66), caught by the user, not the checklist. Failure case 10 records it.
+
 ## [1.3.10] — 2026-12-05
 
 - Versioning rule completed: tag/Release policy added, missing tags v1.3.2–v1.3.8 backfilled, and a pointer to the rule added at the head of §1.18 in the skill body.
