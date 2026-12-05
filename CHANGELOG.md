@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.3.4] — 2026-12-05
+
+Learned from Murkhvail_I's "GOLDEN LIGHT TRAILS V6.0" — a non-entry recreation study of the Dec 1 challenge round, written as a full digital post-production pipeline rather than a single prompt:
+
+- §1.20 added — five rules absorbed as supplements:
+  1. **Medium blend ratios** — mixed-media images register a blend (dominant medium + secondary shares and duties) instead of a single medium verdict; ratios live in the analysis/preset layer, prompts get duty sentences, not percentages.
+  2. **Effect provenance law** — every effect (light trails, ghosting, bloom, particles) must be a transformation of named existing image content; sourceless glowing entities are banned.
+  3. **Directional ghosting technique card** (`references/directional-ghosting-card.md`) — anisotropic smearing, four-layer residue decay, per-zone path configuration, full-tonal-range color sourcing, three sharpness tiers; includes the owner's tuned preset for this style.
+  4. **Post-pipeline ordering** — effects first, protected-detail recovery last.
+  5. **Material identity lock** — materials carry a no-conversion list; material identity outranks all optical enhancement.
+- §2.5 acceptance gains a §1.20 checklist item (effect provenance + material conversion check).
+- Deliberately NOT absorbed: the percentage weight tables and ±% grading numbers throughout the source (same open A/B variable as prompt-embedded coordinates), and its 45-section format.
+
 ## [1.3.3] — 2026-12-05
 
 Learned from the winning prompts of the owner's X "Daily Recreation Challenge" (7 rounds, Nov 20 – Dec 5; winners scored 88–92% on blind text-only recreation):
