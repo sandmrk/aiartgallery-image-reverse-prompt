@@ -1,5 +1,18 @@
 # Changelog
 
+## Versioning rule （版本规则，2026-12-05 用户令立）
+
+- **MAJOR（大改版，X.0.0）**：输出格式或正本骨架变更——输出格式换代、六层结构重构、交付物构成变化；老词按新规矩需要重写。
+- **MINOR（中改版，x.Y.0）**：新增协议/章节/审计维度，或纪律的新增、废止与反转（如新增 §1.19–§1.21、废止字符上限）。
+- **PATCH（小改版，x.y.Z）**：既有条款的增补与修订、失败案例新增、措辞与参数修正。
+
+本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。
+
+## [1.3.9] — 2026-12-05
+
+- Adopt the versioning rule above (governance only, no change to prompt behavior).
+
+
 ## [1.3.8] — 2026-12-05
 
 Learned from a peer reverse-engineering of the same teal image (AZURE ORNAMENT V2.0), whose author repaired the pose and extended the design into a full system:
