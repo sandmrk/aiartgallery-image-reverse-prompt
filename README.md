@@ -25,6 +25,9 @@ references/
   mj-tone-preset.md          MJ 基调预设
   absorbed-prompt-craft-20261113.md  外部方法吸收记录（提示词工艺）
   absorbed-lunarxuan-20261101.md     外部方法吸收记录（LunarXuan 反推法）
+  absorbed-her-pack-20261205.md      外部方法吸收记录（另一条反推专线技能包：三层前置/投影签名/静帧情绪证据等）
+  pose-composition-bank.md   姿态构图词库（编号姿态＋中英对照，按图取用）
+  dynasty-light-bank.md      朝代光照与渲染词库（光型色温＋唐宋秦光气质）
 ```
 
 ## 使用
