@@ -8,6 +8,10 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [1.3.13] — 2026-12-05
+
+- Focus-center lock for portraits (§1.9 + §2.5): the focal plane is registered at extraction and pinned to the subject's eyes in the prompt — both eyes tack sharp, falloff starting behind the ears; foreground and background blur may frame but never steal focus. Acceptance gains an eye-sharpness cross-check: Laplacian variance of the eye band must lead the other facial-feature regions and stay above ~70% of the original's reading (red-garden baseline: original 1369 vs lips 115 / hair 622; v2 1012 — position right, total sharpness dragged down by overall softening).
+
 ## [1.3.12] — 2026-12-05
 
 - §2.5 tone cross-check extended with two atmosphere proxies: highlight-shoulder width (share of pixels in the 230–255 band; gap >2 pts alarms — a narrow shoulder means hard-clipped highlights and thin glow) and background shadow floor (p10 of background dark areas; gap >15 alarms — a floated floor means grey, airless background). Same field case: the red-garden v2 measured 2.8% / 61 against the original's 6.8% / 21; after color matching it recovered to 4.7% / 32 — most of the way, not all, and recorded as such. A note separates face micro-contrast (texture, style dimension) from light softness so the two are not conflated.
