@@ -1,6 +1,9 @@
 # aiartgallery-image-reverse-prompt
 
+![AI Art Gallery — image-reverse-prompt](assets/banner.svg)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/sandmrk/aiartgallery-image-reverse-prompt)](https://github.com/sandmrk/aiartgallery-image-reverse-prompt/releases)
 [![Skill](https://img.shields.io/badge/Format-Agent%20Skill-blue)](#quick-start)
 [![Stars](https://img.shields.io/github/stars/sandmrk/aiartgallery-image-reverse-prompt?style=social)](https://github.com/sandmrk/aiartgallery-image-reverse-prompt/stargazers)
 
@@ -55,6 +58,8 @@ Then give the agent a reference image and ask for a recreation prompt.
 
 Attach `SKILL.md` (plus the files under `references/` it points to) as context, then send your reference image.
 
+`SKILL.md` is in Chinese (the language the method was debugged in). The complete method in English: [`docs/method-overview.md`](docs/method-overview.md).
+
 **Output** — one code block, ready to paste into GPT Image / your generator of choice:
 
 1. The full prompt (bracket format, English, natural wording)
@@ -79,6 +84,8 @@ references/
                                   methods, what was taken, what was rejected and why
 examples/
   night-market-swordswoman.md     A complete worked example
+docs/
+  method-overview.md              The complete method in English
 ```
 
 ## Method at a glance

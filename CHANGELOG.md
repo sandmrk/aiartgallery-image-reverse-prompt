@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0] — 2026-12-05
+
+- `SKILL.md` gains standard agent-skill YAML frontmatter (`name` / `description`), so skill loaders can discover and auto-trigger it; insider shorthand normalized for public readers.
+- `docs/method-overview.md`: the complete method in English — workflow, audits, protocols, writing rules, output format, verification.
+- README: banner, release badge, English-overview link.
+- `.github/ISSUE_TEMPLATE/failure-case.md`: structured failure-case reports.
+
 ## [1.0.0] — 2026-12-05
 
 Initial public release.
