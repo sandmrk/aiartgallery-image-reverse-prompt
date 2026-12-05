@@ -8,6 +8,10 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [1.3.12] — 2026-12-05
+
+- §2.5 tone cross-check extended with two atmosphere proxies: highlight-shoulder width (share of pixels in the 230–255 band; gap >2 pts alarms — a narrow shoulder means hard-clipped highlights and thin glow) and background shadow floor (p10 of background dark areas; gap >15 alarms — a floated floor means grey, airless background). Same field case: the red-garden v2 measured 2.8% / 61 against the original's 6.8% / 21; after color matching it recovered to 4.7% / 32 — most of the way, not all, and recorded as such. A note separates face micro-contrast (texture, style dimension) from light softness so the two are not conflated.
+
 ## [1.3.11] — 2026-12-05
 
 - §2.5 color dimension gains a mandatory measured cross-check ("tone trio"): luminance distribution (mean gap >8 alarms; median and near-white/near-black read together), color temperature as channel-mean R/B ratio (gap >0.25 fails), and mean saturation (gap >15 fails). Any breach fails the color dimension — fix by post color-matching first, re-prompt only if that does not converge; eyeball-only tone approval is banned. Field case: the red-garden v2 passed six structural checks while all three numbers were off (117.4 / 2.56 / 108 vs the original's 107.5 / 1.83 / 66), caught by the user, not the checklist. Failure case 10 records it.
