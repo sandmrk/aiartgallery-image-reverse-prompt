@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.8] — 2026-12-05
+
+Learned from a peer reverse-engineering of the same teal image (AZURE ORNAMENT V2.0), whose author repaired the pose and extended the design into a full system:
+
+- Pattern audit gains a first check: vocabulary source (mineral strata / botanical / geometric / heraldic) before any motif is named — seven local versions fought "damask" because the source vocabulary was misread.
+- System counting now starts with a negative-space judgment: is the skin area a garment cut-out's empty space or a pigment carrier? (The abdomen was fabric bands plus negative space, not body paint.)
+- New §1.21 repair & extension layer: pose repairs must be declared item by item; series work may extend unseen sides as marked inference, kept out of the single-image fact layer; garment design DNA complements Style DNA; palette entries gain role assignments.
+
 ## [1.3.7] — 2026-12-05
 
 v6 crop-level review — what full-frame checks missed, crops exposed:
