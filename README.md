@@ -11,9 +11,9 @@
 
 *One photo in, one prompt out — and the photo again, from text alone. The right panel is the raw, unedited output of the extracted prompt (excerpts shown, 5,000 chars in full): no reference image fed to the model, no retouching, no color matching.*
 
-![Dunhuang apsara iteration: R13 chosen final vs R14 scored 90/100](docs/showcase_dunhuang_duo.png)
+![Dunhuang apsara: original vs the chosen final of a 13-round iteration loop](docs/showcase_dunhuang_duo.png)
 
-*The same skill, run as a 13-round self-scoring loop on a Dunhuang apsara (65 → 90 points): the quantitative gates picked R14 — the eye picked R13. The gates are alarms, not the verdict (§2.5).*
+*The same skill, run as a 13-round self-scoring loop on a Dunhuang apsara (65 → 90 points). The round beside the original is the chosen final — the quantitative gates scored a later round higher, but the eye picked this one. The gates are alarms, not the verdict (§2.5).*
 
 **Turn any reference image into a production-ready generation prompt — measured, not guessed.**
 
