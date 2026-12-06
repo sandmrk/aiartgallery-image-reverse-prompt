@@ -9,7 +9,7 @@
 
 ![Original → reverse-engineered prompt → recreated from text alone](docs/showcase_triptych.png)
 
-*One photo in, one prompt out — and the photo again, from text alone. The right panel was generated from the extracted prompt (excerpts shown, 5,000 chars in full) with no reference image fed to the model, then finished with the skill's §2.5 quantitative tone cross-check.*
+*One photo in, one prompt out — and the photo again, from text alone. The right panel is the raw, unedited output of the extracted prompt (excerpts shown, 5,000 chars in full): no reference image fed to the model, no retouching, no color matching.*
 
 ![Dunhuang apsara iteration: R13 chosen final vs R14 scored 90/100](docs/showcase_dunhuang_duo.png)
 
