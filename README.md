@@ -11,6 +11,10 @@
 
 *One photo in, one prompt out — and the photo again, from text alone. The right panel was generated from the extracted prompt (excerpts shown, 5,000 chars in full) with no reference image fed to the model, then finished with the skill's §2.5 quantitative tone cross-check.*
 
+![Dunhuang apsara iteration: R13 chosen final vs R14 scored 90/100](docs/showcase_dunhuang_duo.png)
+
+*The same skill, run as a 13-round self-scoring loop on a Dunhuang apsara (65 → 90 points): the quantitative gates picked R14 — the eye picked R13. The gates are alarms, not the verdict (§2.5).*
+
 **Turn any reference image into a production-ready generation prompt — measured, not guessed.**
 
 Give your AI agent one reference image. It returns a complete, copy-paste-ready prompt that *restores* the original: composition geometry, pose anatomy, styling, light & color structure, material rendering logic, depth & atmosphere — extracted layer by layer, audited item by item, and written in the natural language image models actually respond to.
