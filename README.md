@@ -9,7 +9,7 @@
 
 ![Original → reverse-engineered prompt → recreated from text alone](docs/showcase_triptych.png)
 
-*One photo in, one prompt out — and the photo again, from text alone. The right panel is the raw, unedited output of the extracted prompt (excerpts shown, 5,000 chars in full): no reference image fed to the model, no retouching, no color matching.*
+*One photo in, one prompt out — and the photo again, from text alone. The right panel is the raw, unedited output of the extracted prompt (excerpts shown, 4,994 chars in full, re-extracted with the current skill v1.5.2): no reference image fed to the model, no retouching, no color matching.*
 
 ![Dunhuang apsara: original vs the chosen final of a 13-round iteration loop](docs/showcase_dunhuang_duo.png)
 
