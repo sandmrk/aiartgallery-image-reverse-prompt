@@ -15,6 +15,10 @@
 
 *The same skill, run as a self-scoring iteration loop on a Dunhuang apsara (65 → 90 points). The final beside the original is R16: after the loop, a gaze misread was caught and corrected — she looks back at the viewer through half-lowered lids — and the prompt was re-derived with the winning round's full method, keeping its light. The gates are alarms, not the verdict (§2.5).*
 
+![Magenta fur portrait: original vs the final recreation](docs/showcase_magenta_duo.png)
+
+*The field case behind v1.6.2–v1.6.3. The first run under the new skill passed every quantitative gate — and the owner still caught five misses the gates could not see: cool porcelain skin lost to color contamination, a shallow head turn, a sculpted nose, an over-washed makeup layer, oversized hair mass. Three acceptance gates were added on the spot (local skin sampling, hair-mass share, nose relative scale), the prompt was re-run once with ten declared changes, and the final was closed with a free color match — whose first recipe pushed the frame red inside the gate and had to be re-aimed by direction, not by numbers. Hair mass remains slightly heavy; it is left visible here on purpose.*
+
 **Turn any reference image into a production-ready generation prompt — measured, not guessed.**
 
 Give your AI agent one reference image. It returns a complete, copy-paste-ready prompt that *restores* the original: composition geometry, pose anatomy, styling, light & color structure, material rendering logic, depth & atmosphere — extracted layer by layer, audited item by item, and written in the natural language image models actually respond to.
