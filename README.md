@@ -213,6 +213,10 @@ docs/
 
 由 **AI art gallery | @sandmrk** 制作与维护，源自画廊每日复刻背后的生产工作流。
 
+### 来源致谢
+
+本技能是自研体系，同时靠学习他人长大：历次吸收的方法来源（LunarXuan、liangdabiao、luozhilzh、Zemon-tech、Murkhvail_I、AZURE ORNAMENT 反推词作者、X 复刻挑战冠军词作者等）逐条列在英文版 [Sources & acknowledgements](#sources--acknowledgements) 与各 `references/absorbed-*.md` 记录里——收了什么、拒了什么、为什么，都写明了。吸收只取方法、用本技能自己的话重写并经本机实证，不复制任何来源的代码与词面文本。
+
 ## Contributing
 
 Issues and pull requests are welcome — especially new failure cases. If a rule failed you, open an issue with the reference image description, the prompt, and what went wrong; failure cases are how this skill grows.
@@ -224,3 +228,24 @@ Issues and pull requests are welcome — especially new failure cases. If a rule
 ## Credits
 
 Built and maintained by **AI art gallery | @sandmrk**, from the production workflow behind the gallery's daily recreations.
+
+### Sources & acknowledgements
+
+This skill is an original system, and it also grows by studying other people's work. Every absorbed method is credited below and recorded in detail in the matching `references/absorbed-*.md` file (what was taken, what was rejected, and why). Absorption is at the **method level only** — ideas re-implemented in this skill's own words and validated on local jobs; no code or prompt text is copied from the sources.
+
+- **[LunarXuan/image-prompt-reverse](https://github.com/LunarXuan/image-prompt-reverse)** (GPL-3.0) — medium×purpose routing, 3–5 anchors front-loaded, medium-paired negatives (2026-11); the iteration revision mode behind §1.22's freeze protocol (v1.6.0).
+- **[liangdabiao/image-prompt-studio](https://github.com/liangdabiao/image-prompt-studio)** — field-level prompt diffing and the freeze-rate report behind §1.22 (v1.6.0).
+- **[luozhilzh/image-prompt-reverse](https://github.com/luozhilzh/image-prompt-reverse)** (MIT) — the palette control card: core colors are constraints, never picture content (§2.5 palette keep-out check, v1.6.0).
+- **[Zemon-tech/contentCreationAgent](https://github.com/zemon-tech/contentcreationagent)** (`image-style-reverse-engineer`) — the Kelvin color-temperature audit field (§2.5, v1.6.0).
+- **[devanshug2307/Awesome-Nano-Banana-Prompts](https://github.com/devanshug2307/Awesome-Nano-Banana-Prompts)** and the GenAI-Bench compositionality taxonomy — per-subject registration blocks (§1.6.9, v1.6.0).
+- **[linzhiqiu/t2v_metrics](https://github.com/linzhiqiu/t2v_metrics)** (VQAScore) and the DSG question-dependency method — the acceptance question order in §2.5 (v1.6.0).
+- **[chaofengc/IQA-PyTorch](https://github.com/chaofengc/IQA-PyTorch)**, **[image-evaluator](https://pypi.org/project/image-evaluator/)**, **[IDEA-Research/GroundingDINO](https://github.com/IDEA-Research/GroundingDINO)** — named (not yet installed) as the designated metric toolchain in §2.5 (v1.6.0).
+- **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** — its single-source-of-truth JSON pattern is recorded as a proposal, not adopted (v1.6.0 notes).
+- **Prompt-inversion research** (the PH2P / PEZ line; comparative study arXiv:2408.06502) — the finding that a reverse prompt's embedding similarity poorly proxies the generated image's similarity; basis for the "embedding scores are alarms only" rule (§2.5).
+- **Murkhvail_I**, *GOLDEN LIGHT TRAILS V6.0* (shared prompt system) — media-blend ratios, effect provenance, directional ghosting (§1.20, v1.3.4).
+- **The AZURE ORNAMENT reverse prompt** (another author's prompt for the same Qingjin original, shared by the owner) — motif-source-first reading, negative-space priority, the repair & extension layer (§1.10.3 / §1.19.2 / §1.21, v1.3.8).
+- **X 「今日复刻挑战」 winning prompts** — ThiThaoTri17219, mbj109953c (《GPT 指令 V2.4》), chinagt1 (《白羽与黑曜石》): priority layering with a closing geometry lock, same-motif-different-system registration, joint-by-joint pose registration, front-loaded density (§1.19, v1.3.3).
+- **A Chinese sectioned reverse prompt of the Qingjin image** (author unknown, shared by the owner) — makeup itemization, the lighting-rig compile form, pattern organization & termination, the negative category sweep (v1.5.4).
+- **The style-DNA infographic method** (《如何偷取任意图像的视觉风格》) — style archive, forbidden-color list, 40-char style seed (§1.7).
+- **An expert review panel's critique** (photography / illustration / design / concept-art / film reviewers, supplied by the owner, 2026-12-05) — §1.9–§1.18 and the five-dimension acceptance protocol.
+- **《白蕾丝蔷薇·精准复刻版》** (exemplar prompt supplied by the owner) — the structure-control protocol (§1.6).
