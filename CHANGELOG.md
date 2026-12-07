@@ -9,6 +9,10 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [1.7.3] — 2026-12-07
+
+- Patch, an attribution step added to §1.23.2 after the owner twice challenged the shoulder verdict: **before a pose map is fed, overlay it back onto the original and check every named joint against the anatomy.** In this case the overlay acquitted the map — both shoulder points sit exactly on the real joints, the 29.3% span and 7.9° rightward-opening tilt intact — and convicted the generator: on the v5 output's overlay, both shoulder joints collapse onto a single near-side shoulder mass. Without the overlay step, extraction error and reproduction error are indistinguishable and iteration goes blind. The shoulder-axis weakness is the generator's, documented across three rounds (narrowed / levelled / torso-rotated).
+
 ## [1.7.2] — 2026-12-07
 
 - Patch, second calibration correction to §1.23, from the very next run (v5 of the same case): the numeric shoulder sentence added in v1.7.1 is **necessary but not sufficient**. With the sentence in place, the model executed "tilt" as rotating the whole torso side-on — shoulder span collapsed further to 13.2% and tilt to 0.2°, the worst of the three rounds (text-only 24.5% / 1.9°, pose-map 16.4% / 1.4°). On this route, emphasizing pose makes the torso over-rotate; the shoulder line as a picture-plane quantity is a structural blind spot that text pressure cannot fix. Amended rule: when span/tilt fail, suspect torso over-rotation first and pin the chest-direction angle instead of adding more shoulder pressure. (The workshop's return note for that run claimed the shoulders had opened; the re-measurement showed the opposite — garment volume mistaken for shoulder width. Acceptance stays measurement-first.)
