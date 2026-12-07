@@ -21,6 +21,7 @@
 - `hands the length of the face from chin to hairline; palm about as long as the middle finger; middle finger longest, index and ring nearly equal, the little finger reaching only the top joint of the ring finger; knuckles on a gentle arc, never a straight row; each finger three tapering segments, the thumb two`
 - 脸：`eyes on the horizontal midline of the head; the face in three equal thirds — hairline to brow, brow to nose base, nose base to chin; one eye-width between the eyes, five eye-widths across the face`（2026-11-13 补两锁：**鼻翼宽 ≈ 两眼间距、唇宽 ≈ 双瞳间距**，`the nose wings as wide as the gap between the eyes, the mouth as wide as the distance between the pupils, the facial midline true and symmetrical`）
 - 解剖计数锁（复杂姿势时 Pose 段加一行，模板见 `references/absorbed-prompt-craft-20261113.md`）：肢体与手指数目正向数清＋负向排净；承重点写明压陷，防悬浮。**计数锁之外还要给每条手臂派活**（哪条臂、什么路线、哪只手、干什么），只写总数时模型会把一个动作拆成两只手（2026-11-13 回眸图三臂实证）。
+- **面部标志点相对量登记（2026-12-07 增补，源 ChatGPT 玫红单评审二轮复核）**：脸型不许只写形容词组合——逐项登记相对量：颧宽→颌宽的收束比（下颌收窄的速度）、眼距与单眼宽之比、鼻长占脸长之比、下巴长宽比、上下唇厚比。落词把比值转成关系句（jaw narrowing quickly below the cheekbones 一类），验收裁脸时按登记逐项对。脸「略宽略圆」这类整体漂移，根源常在收束比没登记。
 - **交付前计数验收（2026-11-13 立，源于同单漏检）**：复杂姿势成图交付前必须逐个数清臂、手、腿、足的数目（亲眼数＋必要时计数工具复核），数目不对不许交付、不许用「看着还行」过关。
 
 验收眼：
@@ -49,7 +50,7 @@
 
 验收眼：三种以上高饱和色抢戏、肤色被环境色污染发绿发灰、点缀色面积过大与主体争主角 → 色彩不合格。
 
-**Selin 第 1 课增补（2026-11-14 吸收）**：
+**Selin 第 1 课增补（2026-11-14 吸收，笔记存 video/prompt-craft/selin_color_lesson1_study.md）**：
 - **明暗归块先于配色**：写词先定基调（浅/中/深）与对比（拉满/收窄）；**暗场图留一个亮口**（受光皮肤/一片纱/一道缎面窄高光），**浅色图钉一颗黑钉**（腰带/头发/鞋等一处真深色）。人与紧邻背景必须差出一档明显灰度，只靠色相区分＝不合格。
 - **色相家族 ≤2**：黑白灰米、金银、肤色不计；同色相深浅算一家。Palette 句先数家族再报颜色。
 - **天生明度**：黄不许压暗（压暗必脏，深暖改用棕/焦糖/驼）；绿可放心压暗（墨绿/祖母绿）；蓝紫天生深；红压暗走酒红、提亮走粉但忌粉＋大面积＋多色。
