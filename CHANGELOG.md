@@ -9,6 +9,10 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [1.6.4] — 2026-12-07
+
+- Field patch, same case closed (failure case 13, third sequel — the owner picked the third run raw as the final): (1) **Geometry-lock completeness** (§1.19.1): every element carrying a count or size lock in the body must be restated in the closing geometry lock, box and magnitude included — the earring had a full spec in the body but was absent from the lock, and undershot for two runs; once written into the lock ("fills the box"), it landed at exactly the original's height share (6.1%). Pre-flight check: walk the body's lock list and name each item in the lock. (2) **Outline taper** (§1.19.4): a shape name is only half a form — state which side is wider and which way it tapers; "trapezoid" alone produced a rectangular emerald cut. (3) **Ratio-sentence efficacy bound** (§2.5): ratio sentences work but do not finish the job — hair mass moved 59.0% → 54.7% against the original's 50.0% in one round; expect roughly half the gap closed per round and score it a half-pass, not a wording failure. The case also records a process fault worth naming: the undershoot was *noted* in the nv2 acceptance and still shipped with the final — a noted miss on an owner-named dimension is not a closed miss.
+
 ## [1.6.3] — 2026-12-07
 
 - Patch: color-match recipe gains a second option. Full per-channel quantile mapping nails the whole-frame numbers but amplifies a source image's own skin hue-ratio error (this run's cheek went to 209/181/183, discarded); when the source skin hue ratio is already off, use the gentle recipe instead (hue-preserving gamma lift + light channel gains + saturation trim) and judge by the local skin patch, not by whole-frame numbers matching. Failure case 13 gains its nv2 appendix: the hair-mass sentence failed to move the router's default volume, and "compact" shrank the earring — volume-class elements need relative-quantity relations, adjectives govern form, not scale.
