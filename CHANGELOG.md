@@ -9,6 +9,10 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [1.7.4] — 2026-12-07
+
+- Patch, the shoulder repair round (§1.23.5): **emphasized rendering works, partially.** Re-rendering the same measured map with the shoulder segment as a thick bar with large joint discs and a filled torso panel from shoulders to hips (the torso's orientation becomes an area, not two points), plus an anti-profile sentence in the prompt, recovered shoulder span from 13.2% to 21.3% of frame width (original 29.3%) and put the far shoulder within measurement noise; tilt reached 2.3° against the original's 7.9° — right direction, roughly a third of the magnitude. Standing guidance: the shoulder axis can be repaired to "most of the way"; report the residual honestly instead of promising a full lock. (A recurring stand-collar error across all three pose-map rounds, absent in text-only rounds, is recorded in the case notes as an unverified hypothesis about the map's neck triangle — not promoted to a rule.)
+
 ## [1.7.3] — 2026-12-07
 
 - Patch, an attribution step added to §1.23.2 after the owner twice challenged the shoulder verdict: **before a pose map is fed, overlay it back onto the original and check every named joint against the anatomy.** In this case the overlay acquitted the map — both shoulder points sit exactly on the real joints, the 29.3% span and 7.9° rightward-opening tilt intact — and convicted the generator: on the v5 output's overlay, both shoulder joints collapse onto a single near-side shoulder mass. Without the overlay step, extraction error and reproduction error are indistinguishable and iteration goes blind. The shoulder-axis weakness is the generator's, documented across three rounds (narrowed / levelled / torso-rotated).
