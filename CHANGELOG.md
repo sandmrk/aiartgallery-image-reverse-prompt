@@ -9,6 +9,10 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [1.7.2] — 2026-12-07
+
+- Patch, second calibration correction to §1.23, from the very next run (v5 of the same case): the numeric shoulder sentence added in v1.7.1 is **necessary but not sufficient**. With the sentence in place, the model executed "tilt" as rotating the whole torso side-on — shoulder span collapsed further to 13.2% and tilt to 0.2°, the worst of the three rounds (text-only 24.5% / 1.9°, pose-map 16.4% / 1.4°). On this route, emphasizing pose makes the torso over-rotate; the shoulder line as a picture-plane quantity is a structural blind spot that text pressure cannot fix. Amended rule: when span/tilt fail, suspect torso over-rotation first and pin the chest-direction angle instead of adding more shoulder pressure. (The workshop's return note for that run claimed the shoulders had opened; the re-measurement showed the opposite — garment volume mistaken for shoulder width. Acceptance stays measurement-first.)
+
 ## [1.7.1] — 2026-12-07
 
 - Patch, a calibration correction to §1.23 from the same first run, caught by the owner after delivery: **the shoulder line is the first thing a pose map loses.** The original's shoulders span 29.3% of frame width with a 7.9° tilt (frame-left shoulder 4.0% lower, pulled down by the reaching arm); the skeleton-fed output read them at 16.4% span and 1.4° tilt — narrower and flatter than even the text-only round (24.5% / 1.9°). Two dots and one line carry too little weight in the map, so the model defaults to narrow-and-level. Rule added: whenever a pose map is fed, the prompt text must restate the shoulder line numerically (span share, tilt angle, which side sits higher and why), and the acceptance joint table gets two dedicated rows for shoulder span and tilt. The initial report had verified the arm trajectory and called the pose matched while missing this — the miss and the measurements are recorded in `references/absorbed-skeleton-pose-20261207.md`.
