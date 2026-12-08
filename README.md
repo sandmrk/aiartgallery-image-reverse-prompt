@@ -7,6 +7,10 @@
 [![Skill](https://img.shields.io/badge/Format-Agent%20Skill-blue)](#quick-start)
 [![Stars](https://img.shields.io/github/stars/sandmrk/aiartgallery-image-reverse-prompt?style=social)](https://github.com/sandmrk/aiartgallery-image-reverse-prompt/stargazers)
 
+![Blue-butterfly scabbard portrait: original vs the final recreation](docs/showcase_blue_butterfly_duo.png)
+
+*The field case behind v2.1.0 and v2.2.0. A near-black night portrait whose design lives in its coverage boundaries — bare shoulders, a deep V under glitter gauze, a high slit — and in small silverwork that a full-frame read gets wrong: three necklace layers read as two, a scabbard covered in silver relief read as three plain bands, a waist pendant missed entirely, decorative under-eye lines read as tears. Seven rounds (28 credits) landed four new disciplines: the grey mannequin must carry the clothing map and is mandatory for coverage-driven images (§1.23.7), ornaments are audited per item from 2× crops (§1.6.10), the output keeps the original's wallpaper aspect (§1.23.8), and the prompt's exposure target sits one stop above the measured original while the near-black share stays anchored to it (§1.5.6). The right panel is v7, the raw unedited model output.*
+
 ![Original → reverse-engineered prompt → recreated from text alone](docs/showcase_triptych.png)
 
 *One photo in, one prompt out — and the photo again, from text alone. The right panel is the raw, unedited output of the extracted prompt (excerpts shown, 4,994 chars in full, re-extracted with the current skill v1.5.2): no reference image fed to the model, no retouching, no color matching.*
