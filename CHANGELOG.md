@@ -9,6 +9,10 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [3.0.3] — 2026-12-14
+
+PATCH, §1.32 from phoenix-crown rounds v7-v8, owner-ordered, v8 finalized. (A) Brightness and highlight-area lock: mean/median/p90/near-white share enter the audit and the compare table; highlights are judged by area, not just brightness (original near-white 1.75% vs render 0.18% was a highlight-range failure), and the prompt names broad blown specular areas with their landing spots. (B) Depth-of-field range lock: the sharp plane and the melt list are written explicitly, Negative bans deep focus and sharpness where the original dissolves. (C) Exposure-saturation coupling: raising exposure washes saturation (v8 mean recovered 87.2 to 105.7 while saturation fell 117.5 to 92.4), so single-variable fixes predict the coupled direction in the C ledger and report coupled items in pairs. (D) Regeneration is not retouching: every round changes only the prompt and regenerates the whole image, never local color grading, with generation IDs and credit charges kept as the evidence chain.
+
 ## [3.0.2] — 2026-12-14
 
 PATCH, color restoration made operational at the owner's order. The local precheck tool now also emits channel means and forehead/cheek skin-local samples, and gains a compare mode: one command prints the color triple-lock table (R/B, saturation, mean, median, near-black, skin-local R/B, each with its gate and pass/fail, plus channel means and red-field area). §1.31 now requires running compare at case start and at acceptance, with every over-gate item registered back into the C ledger for pre-compensation — no more reporting color as "close enough". Verified on the phoenix-crown case: v7 passes every color lock with only brightness over gate; v6 fails six items, matching the human-eye read.
