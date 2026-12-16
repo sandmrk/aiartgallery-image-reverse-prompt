@@ -342,4 +342,8 @@ Initial public release.
 - `references/`: mode-91 bracket format spec, portrait craft checklist, China dynasty style guide, recreation meta-prompt, MJ tone presets, pose & composition bank, dynasty lighting bank, and the absorption records documenting what was learned from other methods — and what was deliberately not taken.
 - `examples/`: one complete worked example (night-market swordswoman).
 
-The method is maintained from a live production workflow; rules are added when a real recreation fails without them.
+The method is maintained from a live production workflow; rules are added when a real recreation fails without them.## v3.1.0（2026-12-16，MINOR，白青双姝＋月下猫耳双单六轮迭代实证，用户令固化）
+- 新增 §1.34 六件：媒介判读先于一切（幻真 CG 误写写实摄影全盘推翻）；人物锐度分区（柔光只属背景，脸眼妆线发饰锐利）；多主体布局关系句（大小前后头高接触点先写死）；颜色构成分析（通道序/R/B/饱和/肤色暖冷，改色前必做，中性色温明写 neither warm nor cool，皮肤暖冷与全图色温分开）；偏色回调半档防矫枉过正；单变量迭代节奏与前后对比图交付。
+- 猫耳单 v6 色彩三锁全过（mean 150.2、median 差 +0.7、R/B 1.066、肤色局部近重合），对比图上仓库首页第一位。
+
+

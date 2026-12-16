@@ -3,7 +3,6 @@ name: aiartgallery-image-reverse-prompt
 description: "Image reverse-engineering and recreation prompt skill: full measured extraction from a reference photo (composition geometry, pose anatomy, lighting/color structure, materials, depth/air) compiled into a ready-to-feed GPT Image prompt (mode-91 bracket format), with portrait craft checks, dynasty style audit, style-DNA archiving for series work, a five-dimension similarity acceptance protocol with quantitative tone checks, and a field failure-case library."
 license: CC BY-NC 4.0
 ---
-
 # 图片复刻提示词 Skill
 
 ## Goal
@@ -349,6 +348,17 @@ license: CC BY-NC 4.0
 2. **面部几何相对比较句**：无原图量测的原创角色，面部比例不用绝对数值，用模型熟悉的参照系定方向——如「中庭明显短于一般成熟时装模特儿」「颧骨完全融入面部曲线，不形成突出骨骼」。参照系选模型训练分布里的强原型（时装模特儿、成熟冷艳美女、网红脸），一句比较同时给出目标方向与排除方向。落点：原创角色五官段；复刻单仍以量测为准，本条只作量测的语义转译补充，不替代 F 账数值。
 
 **没拿**：窄范围百分比构图参数（94–96% 类，模型只能粗读，与词面无数值定版冲突）、相机型号与拍摄参数串（GFX100 II/F1.7/14-bit RAW，只作风格暗示不作控制）、核心特征三遍重复（标题＋正文＋锁定段，收益递减，本机靠约束登记与牺牲序保权重）。
+
+### 1.34 双单迭代实证：媒介判读、锐度分区、颜色构成与偏色回调（2026-12-16 白青双姝＋月下猫耳两单六轮迭代，用户令固化）
+
+两单同日连跑、同类错误连犯，方法收口如下，与 §1.31 三锁、§1.32 亮度锁配套执行：
+
+1. **媒介判读先于一切**：开工先判媒介是写实摄影、幻真 CG 还是插画，判错后面全错。白青单 v1–v2 把梦幻幻真 CG 写成 photorealistic，出来湿冷锐利、脸成熟，用户一句「美感，画面风格不一样」全盘推翻；改回 dreamy semi-realistic fantasy CG＋奶白柔光＋幼态精致五官才对。媒介句编译前置，Negative 禁对立媒介（幻真 CG 禁 photorealistic gritty photography 与 mature faces，写实摄影禁 flat illustration）。
+2. **人物锐度分区**：幻真 CG 的柔光只属于背景与水面，人物脸、眼、睫毛、妆线、发饰必须锐利可读。词面明写 faces razor sharp、bloom kept to background only、no haze over the faces；只写 dreamy soft bloom 模型会把雾盖到脸上（白青 v5 实证，用户点名「人物清晰度不符合原图」）。
+3. **布局关系句**：多主体先写死相对关系再写个体——谁大谁小、谁前谁后、头高低差、接触点（倚肩/搭爪）、视线方向。白青 v3 两人等大并排、猫耳单靠个体描述撑不住构图；加 exact layout 关系句后位置、情绪、相对关系一轮对位。衣服、发饰、饰品逐件登记入词，不许合并成「华丽服饰」一类概括。
+4. **颜色构成分析（改色前必做）**：偏色修正前先读原图通道构成，不许凭观感下药——通道均值序（谁最高谁最低）、R/B 定色温方向、饱和与低饱和面积占比、主色板色块、肤色局部 R/B 定皮肤暖冷。猫耳单原图 R154/G135/B153 是中性丁香银、皮肤暖瓷白（额头 R/B 1.29）；没分析就下药的结果是 v4 推浓偏红、v5 矫枉过正推蓝推冷，v6 按构成写 neutral color temperature＋warm porcelain white 才全闸过。色温中性就明写 neither warm nor cool，皮肤暖冷与全图色温分开写、分开验。
+5. **偏色回调半档**：单变量修正的方向对了、量过头是常态（亮度、饱和、色温皆然）。下一轮回调半档而非推翻重来，冻结已对上的段落逐字不动；每轮 compare 对表带数报告偏差方向，方向错了就是错，不许只报在闸内。
+6. **迭代节奏**：一轮只攻用户点名或量测最差的一类变量（媒介→布局细节→亮度→清晰度→色准），其余冻结；自评分数只作留痕，定版权在用户眼睛。交付可附前后对比图（左原图、中完整提示词、右成图），提示词一字不删。
 
 ### 2. 构图拆解（中文 bullet points）
 - **主体定位**：必须用百分比或分数量化（如头部在画面高度43%、左右各占五分之一、脚下完整可见），禁用"大概""差不多"。
