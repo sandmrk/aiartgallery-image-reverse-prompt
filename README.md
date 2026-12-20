@@ -13,11 +13,27 @@ Give your AI agent one reference image. It returns a complete, copy-paste-ready 
 
 > Reverse engineering is **restoration**. The goal is not to "describe" a picture — it is to rebuild it.
 
-[中文说明 ↓](#中文说明) · [Showcase field cases](docs/showcase-cases.md) · [Method in English](docs/method-overview.md)
+[English](#aiartgallery-image-reverse-prompt) · [中文说明 ↓](#中文说明) · [Showcase field cases](docs/showcase-cases.md) · [Method in English](docs/method-overview.md)
+
+For Claude Code and other AI agents. Input: one reference image. Output: one complete prompt, a Negative line, and an optional Signature line.
 
 ```bash
 git clone https://github.com/sandmrk/aiartgallery-image-reverse-prompt.git ~/.claude/skills/aiartgallery-image-reverse-prompt
 ```
+
+<details>
+<summary>What the output looks like</summary>
+
+```text
+[Composition] vertical portrait, subject occupying the left two thirds, moon disc behind the head
+[Subject] young woman with cat ears, silver-lilac hair, warm porcelain skin, gaze into the lens
+[Light and color] neutral color temperature, warm skin kept separate, bloom in background only
+Negative: no warm color cast, no haze over the face, no extra fingers, no text
+```
+
+Excerpt only — the full prompt runs to thousands of characters. See [`examples/`](examples/).
+
+</details>
 
 ![Cat-ear moon portrait: original, full prompt, recreation](docs/showcase_cat_moon_triptych.png)
 
@@ -27,12 +43,13 @@ git clone https://github.com/sandmrk/aiartgallery-image-reverse-prompt.git ~/.cl
 
 *Color is an area-weighted sum: audit the shares, not just the palette (§1.26). [Full case notes](docs/showcase-cases.md).*
 
+<details>
+<summary>More showcase cases</summary>
+
 ![Blue-butterfly scabbard portrait: original vs recreation](docs/showcase_blue_butterfly_duo.png)
 
 *Coverage boundaries and small silverwork, audited per item from crops; grey-mannequin pose protocol (§1.24). [Full case notes](docs/showcase-cases.md).*
 
-<details>
-<summary>More showcase cases</summary>
 
 ![Original → reverse-engineered prompt → recreated from text alone](docs/showcase_triptych.png)
 
