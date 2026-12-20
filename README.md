@@ -7,37 +7,42 @@
 [![Skill](https://img.shields.io/badge/Format-Agent%20Skill-blue)](#quick-start)
 [![Stars](https://img.shields.io/github/stars/sandmrk/aiartgallery-image-reverse-prompt?style=social)](https://github.com/sandmrk/aiartgallery-image-reverse-prompt/stargazers)
 
-![Cat-ear moon portrait: original, full prompt, recreation](docs/showcase_cat_moon_triptych.png)
-
-*The field case behind v3.1.0. Two recreations in one day, six rounds each, and the same classes of error kept recurring until they were codified into §1.34. The first case was read as photorealistic photography when it was dreamy fantasy CG — wet, sharp and mature where the original was milky and youthful — and the whole run had to be re-derived once the medium was named correctly. Then the bloom that belonged to the background was allowed over the faces, and sharpness had to be zoned: faces, eyes, lashes and ornaments razor sharp, softness kept to water and backdrop. This case added the color lesson. The original is neutral lilac-silver — channel means R154/G135/B153, red and blue nearly equal, saturation 46.9 — with warm porcelain skin. Correcting by feel pushed it red and rich in one round, then overcorrected blue and cold in the next; only after reading the channel composition and writing neutral color temperature with warm porcelain skin as separate facts did every gate pass at once: mean 150.2 against 142.9, median within 0.7, R/B 1.066 against 1.012, skin samples nearly identical. The right panel is that run, raw and unedited, from the full prompt in the middle panel. What it still misses: the frame runs half a stop bright, and the star brooch sits slightly lower than the original's.*
-
-![Gold-mask portrait: original (cropped extraction) vs the final recreation](docs/showcase_gold_mask_duo.png)
-
-*The field case behind v2.6.0. A wallpaper-aspect portrait buried in gold — a filigree half-mask, a miniature palace on the crown, a phoenix, kingfisher featherwork, a fingertip resting under the lip — whose global color is an area-weighted sum, and that is exactly how the first four runs failed it: every version matched the structure and missed the grade, because the prompt argued about red with adjectives while the generated frame quietly grew more red area (peonies and pink smoke spreading past their borders) and the model's own bias for dark opulent portraits pushed black and red further still. The case was codified into §1.26: audit the color-area shares, not just the palette; spend the prompt's words on area allocation — which zones the red may occupy, which zones stay dark, which stay luminous; and pre-compensate the model's measured bias in the opposite direction before the first run, not after the fourth. The first run under the new protocol (v5) landed the closest global grade of the case in one shot. The owner then caught what the gates had not: two runs had silently come back at 2:3 instead of the original's wallpaper aspect, and the skin — porcelain-cool in the original — was warm in every version, a miss the global numbers had diluted away under black silk and gold. The right panel is the corrective run, v6, raw and unedited: the aspect is the original's again, the global red-blue ratio sits on the original's value, and the skin is lit under its own neutral light, shielded from the amber grade. What it still misses is reported the same way: locally the skin remains warmer than the original's porcelain, the overall saturation runs low, and the mask's cheek filigree picked up a red backing the original does not have. Canvas dimensions and local skin sampling are acceptance items now — because this case proved a global pass can hide both.*
-
-![Blue-butterfly scabbard portrait: original vs the chosen final recreation, v13](docs/showcase_blue_butterfly_duo.png)
-
-*The field case behind v2.1.0, v2.2.0 and the mannequin protocol. A near-black night portrait whose design lives in its coverage boundaries — bare shoulders, a deep V under glitter gauze, a high slit — and in small silverwork that a full-frame read gets wrong: three necklace layers read as two, a scabbard covered in silver relief read as three plain bands, a waist pendant missed entirely, decorative under-eye lines read as tears. The early rounds landed the disciplines this skill now runs on: the grey mannequin must carry the clothing map (§1.23.7), ornaments are audited per item from 2× crops (§1.6.10), and the exposure target sits one stop above the measured original while the near-black share stays anchored to it (§1.5.6). Three rounds of local patching then traded errors back and forth until the owner ordered the whole case re-derived in one full pass; the re-derivation exposed the mannequin itself as the residual error — zones drawn from a silhouette impression, hand-guessed joints, a solid-oval headdress twice the real band's area — and the case was codified into a construction protocol (§1.24: measured skeleton first, every zone fitted along the bone lines, a pre-generation acceptance before the mannequin may be used). Its first run, v12, solved the geometry and was chosen as the final of that round. The right panel is the case re-run once more under v2.7.0, whose four audit tables this image helped provoke: a landmark coordinate table with relational constraints, a per-material optical behavior table, a per-case sacrifice ladder, and a post-production target register. Every relational lock landed — the raised hand clearly above the eyes, pommel level with the crown top, the lower hand flat on the sheath with the forearm near horizontal — and the night finally held: the near-black share came back inside its anchor for the first time in this case's history, where v12 had washed it out by twenty-two points. What it still misses is reported the same way: the backend snapped the canvas to 0.563 against the original's 0.479, so the frame is less elongated than the original; the chest cluster spreads into two silver sprays instead of the original's two flowers stacked on the center line, and the long waist pendant did not appear. The owner chose this run as the final anyway — content and grade over canvas — and the gate that caught the aspect is now the first step of acceptance (§2.5), so the miss is on the record rather than under it.*
-
-![Original → reverse-engineered prompt → recreated from text alone](docs/showcase_triptych.png)
-
-*One photo in, one prompt out — and the photo again, from text alone. The right panel is the raw, unedited output of the extracted prompt (excerpts shown, 4,994 chars in full, re-extracted with the current skill v1.5.2): no reference image fed to the model, no retouching, no color matching.*
-
-![Dunhuang apsara: original vs the chosen final](docs/showcase_dunhuang_duo.png)
-
-*The same skill, run as a self-scoring iteration loop on a Dunhuang apsara (65 → 90 points). The final beside the original is R16: after the loop, a gaze misread was caught and corrected — she looks back at the viewer through half-lowered lids — and the prompt was re-derived with the winning round's full method, keeping its light. The gates are alarms, not the verdict (§2.5).*
-
-![Magenta fur portrait: original vs the final recreation](docs/showcase_magenta_duo.png)
-
-*The field case behind v1.6.2–v1.6.3. The first run under the new skill passed every quantitative gate — and the owner still caught five misses the gates could not see: cool porcelain skin lost to color contamination, a shallow head turn, a sculpted nose, an over-washed makeup layer, oversized hair mass. Three acceptance gates were added on the spot (local skin sampling, hair-mass share, nose relative scale) and the prompt was re-run with ten declared changes; a free color match then pushed the frame red inside the gate and had to be re-aimed by direction, not by numbers. The owner still was not done: the earring had shrunk to a quarter of its area and lost its sparkle, so a third run rewrote it with a relative-size anchor — nearly as tall as the earlobe is long — and landed it at exactly the original's height share, star flare included. The final above is that third run, raw and unedited, chosen over the color-matched version. Hair mass remains slightly heavy; it is left visible here on purpose.*
-
 **Turn any reference image into a production-ready generation prompt — measured, not guessed.**
 
 Give your AI agent one reference image. It returns a complete, copy-paste-ready prompt that *restores* the original: composition geometry, pose anatomy, styling, light & color structure, material rendering logic, depth & atmosphere — extracted layer by layer, audited item by item, and written in the natural language image models actually respond to.
 
 > Reverse engineering is **restoration**. The goal is not to "describe" a picture — it is to rebuild it.
 
-[中文说明 ↓](#中文说明)
+[中文说明 ↓](#中文说明) · [Showcase field cases](docs/showcase-cases.md) · [Method in English](docs/method-overview.md)
+
+```bash
+git clone https://github.com/sandmrk/aiartgallery-image-reverse-prompt.git ~/.claude/skills/aiartgallery-image-reverse-prompt
+```
+
+![Cat-ear moon portrait: original, full prompt, recreation](docs/showcase_cat_moon_triptych.png)
+
+*Original → full prompt → recreation from text alone, raw and unedited. Six rounds, color-composition analysis, every gate passed. [Full case notes](docs/showcase-cases.md).*
+
+![Gold-mask portrait: original vs recreation](docs/showcase_gold_mask_duo.png)
+
+*Color is an area-weighted sum: audit the shares, not just the palette (§1.26). [Full case notes](docs/showcase-cases.md).*
+
+![Blue-butterfly scabbard portrait: original vs recreation](docs/showcase_blue_butterfly_duo.png)
+
+*Coverage boundaries and small silverwork, audited per item from crops; grey-mannequin pose protocol (§1.24). [Full case notes](docs/showcase-cases.md).*
+
+<details>
+<summary>More showcase cases</summary>
+
+![Original → reverse-engineered prompt → recreated from text alone](docs/showcase_triptych.png)
+
+![Dunhuang apsara: original vs the chosen final](docs/showcase_dunhuang_duo.png)
+
+![Magenta fur portrait: original vs the final recreation](docs/showcase_magenta_duo.png)
+
+Full field notes for every case: [docs/showcase-cases.md](docs/showcase-cases.md).
+
+</details>
 
 ---
 
@@ -128,110 +133,21 @@ reference image
 
 ## 中文说明
 
-**AI art gallery | @sandmrk** 的图片反推提示词技能，公开版。
-
-给你的 AI 一张参考图，它返回一份能直接粘贴去生图的完整提示词——逐层量过、逐项审过、按图像模型真正吃的那套语言写成，把原图**还原**出来。
+**AI art gallery | @sandmrk** 的图片反推提示词技能，公开版。给你的 AI 一张参考图，它返回一份能直接粘贴去生图的完整提示词——逐层量过、逐项审过、按图像模型真正吃的那套语言写成，把原图**还原**出来。
 
 > 复刻就是**还原**。目标不是「描述」一张图，而是把它重建出来。
 
-### 为什么做这个
+核心纪律：先量后写（边界框＋相对尺度锁）、光在内容之前（高光图先行）、数清楚别用形容词（道具定数定形）、风格是资产（风格 DNA 存档跨图复用）、不验不算完（五项不可协商先过表）。本仓库每一条纪律，都来自一次真实的翻车；完整案例见 [docs/showcase-cases.md](docs/showcase-cases.md)。
 
-大多数「图转提示词」工具只是给图配文字说明。结果乍看相似，却丢了让原图成立的一切：那道光、那个比例、那件绝不能变多的道具、那个能出卖光源的投影形状。
-
-这个技能是反着来的——一套在几百次真实复刻里磨出来的**取证式工作流**：
-
-- **先量后写。** 每个关键主体都有边界框和相对尺度锁；比例只取中性站立帧，绝不用弯腰、动作中的姿势帧量体型。
-- **光在内容之前。** 专门的光影协议：写任何风格词之前，先把关键受光区的高光图读完。
-- **数清楚，别用形容词。** 道具、背景元素、投影一律写确数与确形——留给模型自由发挥的，它一定给你翻倍。
-- **风格是资产。** 系列图把风格单独抽成风格 DNA 存档（色板、光、质感、禁用色、约 40 字风格种子）跨图复用，一组图不会越做越飘。
-- **不验不算完。** 生成结果与原图逐层比对，五个不可协商特征先过表，再谈细节。
-
-本仓库的每一条纪律，都来自一次真实的翻车。
-
-### 功能一览
-
-| 模块 | 做什么 |
-|---|---|
-| **六层结构提取** | 几何 → 姿态解剖 → 造型 → 光色结构 → 材质渲染 → 景深空气 |
-| **人物五维审计** | 动作 / 表情生理 / 神态 / 眼神（独立成维）/ 情绪——带证据规则（没有可见的泪，就不许写哭） |
-| **光影复刻协议** | 高光图读法、先定全图调性、投影形态＝光源签名 |
-| **结构控制协议** | 元素计数锁、发丝走向图、遮挡分工、否定式定义、反默认脸 |
-| **风格 DNA 协议** | 系列风格存档、禁用色清单、40 字风格种子、五项不可协商特征验收 |
-| **mode-91 输出格式** | 紧凑括号体、≤3000 字符、自然文风——量测只留在流程内部，绝不以坐标形式漏进提示词 |
-| **约束前置** | 构图锁 → 静态锁（背景材质与数量、道具定数、投影形态）→ 主体与质感；约束写在后半段等于写进脚注 |
-| **参考词库** | 编号姿态构图库、朝代光照库（唐/宋/秦光气质）、人像工艺检查表、朝代造型指南 |
-
-### 快速开始
-
-**Claude Code / Agent 技能**
+快速开始：
 
 ```bash
 git clone https://github.com/sandmrk/aiartgallery-image-reverse-prompt.git ~/.claude/skills/aiartgallery-image-reverse-prompt
 ```
 
-然后给 Agent 一张参考图，让它出复刻提示词即可。
+然后给 Agent 一张参考图，让它出复刻提示词即可。其他 Agent 把 `SKILL.md` 连同 `references/` 作为上下文喂入。产出为一个代码块：完整提示词＋一行 Negative＋可选 Signature 行。完整范例见 [`examples/`](examples/)，英文全方法见 [`docs/method-overview.md`](docs/method-overview.md)。
 
-**其他 Agent 或聊天模型**
-
-把 `SKILL.md`（连同它指向的 `references/` 文件）作为上下文喂给模型，再发参考图。英文全方法见 [`docs/method-overview.md`](docs/method-overview.md)。
-
-**产出**——一个代码块，直接粘进 GPT Image 或你用的生图端：
-
-1. 完整提示词（括号体、英文、自然文风）
-2. 一行 Negative
-3. 一行 Signature（可选水印规格，换成你自己的或整行删掉）
-
-完整范例见 [`examples/`](examples/)。
-
-### 仓库结构
-
-```
-SKILL.md                          技能本体：全流程与全部纪律
-references/
-  bracket-format-mode91.md        输出格式规范（紧凑括号体 mode-91）
-  portrait-craft-checklist.md     人像写词与验收检查表
-  china-dynasty-style-guide.md    朝代造型指南（先断代、再落笔）
-  recreation-meta-prompt.md       复刻元提示词
-  mj-tone-preset.md               MJ 基调预设
-  pose-composition-bank.md        姿态构图词库（编号、中英对照）
-  dynasty-light-bank.md           朝代光照与渲染词库
-  absorbed-*.md                   吸收记录：从其他方法里学了什么、收了什么、
-                                  拒了什么、为什么
-examples/
-  night-market-swordswoman.md     一份完整范例
-docs/
-  method-overview.md              英文版全方法
-```
-
-### 方法一览
-
-```
-参考图
-   │
-   ├─ 0. 视觉核心句——这张图之所以是它自己的那个组合
-   ├─ 1. 元素审计（没审过的元素不许进词）
-   ├─ 2. 人物五维审计（有人物时）
-   ├─ 3. 六层提取（几何 → 景深空气）
-   ├─ 4. 光影协议 + 风格 DNA（系列图）
-   ├─ 5. 写词——约束前置、自然文风
-   └─ 6. 反向验收——生成后逐层比对
-```
-
-### 参与贡献
-
-欢迎 Issue 和 PR——尤其欢迎新的翻车案例。哪条纪律在你手上失效了，就按 failure-case 模板开 Issue：参考图描述、产出的提示词、错在哪一层。这个技能就是靠翻车案例长大的。
-
-### 许可证
-
-[MIT](LICENSE)——随便用、随便改、随便发。署名感谢，但不强制。
-
-### 署名
-
-由 **AI art gallery | @sandmrk** 制作与维护，源自画廊每日复刻背后的生产工作流。
-
-### 来源致谢
-
-本技能是自研体系，同时靠学习他人长大：历次吸收的方法来源（LunarXuan、liangdabiao、luozhilzh、Zemon-tech、Murkhvail_I、AZURE ORNAMENT 反推词作者、X 复刻挑战冠军词作者等）逐条列在英文版 [Sources & acknowledgements](#sources--acknowledgements) 与各 `references/absorbed-*.md` 记录里——收了什么、拒了什么、为什么，都写明了。吸收只取方法、用本技能自己的话重写并经本机实证，不复制任何来源的代码与词面文本。
+参与贡献欢迎 Issue 和 PR，尤其欢迎新的翻车案例。许可证 MIT。来源致谢见下方英文版与各 `references/absorbed-*.md` 记录——收了什么、拒了什么、为什么，都写明了；吸收只取方法、用本技能自己的话重写并经本机实证，不复制任何来源的代码与词面文本。
 
 ## Contributing
 
