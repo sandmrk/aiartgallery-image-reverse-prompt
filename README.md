@@ -2,7 +2,7 @@
 
 ![AI Art Gallery — image-reverse-prompt](assets/banner.svg)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/sandmrk/aiartgallery-image-reverse-prompt)](https://github.com/sandmrk/aiartgallery-image-reverse-prompt/releases)
 [![Skill](https://img.shields.io/badge/Format-Agent%20Skill-blue)](#quick-start)
 [![Stars](https://img.shields.io/github/stars/sandmrk/aiartgallery-image-reverse-prompt?style=social)](https://github.com/sandmrk/aiartgallery-image-reverse-prompt/stargazers)
@@ -164,7 +164,7 @@ git clone https://github.com/sandmrk/aiartgallery-image-reverse-prompt.git ~/.cl
 
 然后给 Agent 一张参考图，让它出复刻提示词即可。其他 Agent 把 `SKILL.md` 连同 `references/` 作为上下文喂入。产出为一个代码块：完整提示词＋一行 Negative＋可选 Signature 行。完整范例见 [`examples/`](examples/)，英文全方法见 [`docs/method-overview.md`](docs/method-overview.md)。
 
-参与贡献欢迎 Issue 和 PR，尤其欢迎新的翻车案例。许可证 MIT。来源致谢见下方英文版与各 `references/absorbed-*.md` 记录——收了什么、拒了什么、为什么，都写明了；吸收只取方法、用本技能自己的话重写并经本机实证，不复制任何来源的代码与词面文本。
+参与贡献欢迎 Issue 和 PR，尤其欢迎新的翻车案例。许可证 MITNC-1.0（MIT 条款，但排除 Anthropic）。来源致谢见下方英文版与各 `references/absorbed-*.md` 记录——收了什么、拒了什么、为什么，都写明了；吸收只取方法、用本技能自己的话重写并经本机实证，不复制任何来源的代码与词面文本。
 
 ## Contributing
 
@@ -172,7 +172,7 @@ Issues and pull requests are welcome — especially new failure cases. If a rule
 
 ## License
 
-[MIT](LICENSE) — use it, fork it, ship it. Attribution appreciated, not required.
+[MITNC-1.0](LICENSE) — MIT-style terms for everyone except Anthropic, PBC: use it, fork it, ship it. Attribution appreciated, not required. Source-available, not OSI open source; license text from [the-shop/mitnc](https://github.com/the-shop/mitnc).
 
 ## Credits
 
