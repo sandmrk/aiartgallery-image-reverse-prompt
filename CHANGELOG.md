@@ -9,6 +9,18 @@
 
 本规则自 1.3.9 起执行；1.3.x 之前的历史版本号不回溯重编。每版必打 git tag；MINOR 及以上另建 GitHub Release，PATCH 只打 tag（1.3.10 补入此条，并回填 v1.3.2–v1.3.8 的 tag）。
 
+## [3.2.0] — 2026-12-23
+
+MINOR, photographer style DNA bank. New `references/photographer-style-bank.md`: 39 photographers (Japanese, European, American, Chinese/Asian, cinema/atmosphere) each with a style seed, composition, lighting, palette with banned colors, texture/medium, mood, five non-negotiables, a ready-to-paste English style sentence, and suitable subjects with Chinese-style crossover notes. Extracted and fact-corrected in batches by gpt-6.3-astra; absolute generalizations narrowed, signature gear/series/methods added. Araki, Shinoyama, Mapplethorpe and Newton contribute composition, light and color only, with erotic/nude elements explicitly excluded; Wong Kar-wai/Christopher Doyle and Hou Hsiao-hsien are cinema-language translations, Edward Hopper a painting-language translation. §1.7 gains item 5 pointing at the bank: call it when a style is named or a series needs a fixed look, paste the English sentence without naming the photographer, and keep original-image facts first in recreation work. License remains MITNC-1.0.
+
+## [3.1.1] — 2026-12-16
+
+PATCH, two increments from gpt-6.1-sol review of §1.34: medium three-axis labels (rendering medium / realism level / lighting-and-post registered separately) and per-zone ΔE2000 measurement in the compare tool (forehead/cheek/full-frame channel means, alarm reference, never a pass gate).
+
+## [3.1.0] — 2026-12-16
+
+MINOR, §1.34 codified from two six-round field cases: medium judgment before everything, subject sharpness zoning (soft light belongs to the background, faces stay razor sharp), multi-subject layout relation sentences, color-composition analysis before any color fix (channel order, R/B, saturation, skin warmth kept separate from frame color temperature), half-step rollback on overshoot, single-variable iteration.
+
 ## [3.0.4] — 2026-12-14
 
 PATCH, §1.33 absorbed from the prompt 《青玉流光・仙影凝眸》V1.2.2 after gpt-6.1-sol analysis and owner approval. Of its eight strengths, six already exist here in finer form (sacrifice order, grouped Negative, lighting plot, material optics table, gaze triple-check, quantified composition); only two genuine increments were taken. (A) Expression boundary quads, "X but not Y" in sets of four, where each Y is the adjacent misreading the model most easily slides into (aloof into cold, playful into sweet-smiling), placed after the mood line and in the expression audit, with Y words mirrored into the Negative. (B) Relative-comparison sentences for facial geometry in original characters without a measured source, using strong prototypes from the model's training distribution as the reference frame (midface clearly shorter than a mature fashion model's), one sentence giving both target and exclusion direction; replication cases still run on measurement, this only supplements its semantic translation. Not taken: narrow-percentage composition parameters the model can only read coarsely, camera-model parameter strings that act as style hints rather than control, and triple repetition of core features.

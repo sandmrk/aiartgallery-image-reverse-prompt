@@ -1,9 +1,11 @@
 ---
 name: aiartgallery-image-reverse-prompt
 description: "Image reverse-engineering and recreation prompt skill: full measured extraction from a reference photo (composition geometry, pose anatomy, lighting/color structure, materials, depth/air) compiled into a ready-to-feed GPT Image prompt (mode-91 bracket format), with portrait craft checks, dynasty style audit, style-DNA archiving for series work, a five-dimension similarity acceptance protocol with quantitative tone checks, and a field failure-case library."
-license: CC BY-NC 4.0
+license: LicenseRef-MITNC-1.0
 ---
 # 图片复刻提示词 Skill
+
+技能版本：v3.2.0
 
 ## Goal
 
@@ -115,6 +117,7 @@ license: CC BY-NC 4.0
 2. **禁用色清单（入 04 层与 §4 色板）**：色板提取除主色/色值/亮度分布外，显式点名「禁用色」——一出现就破坏本图风格的外来色相（如暖金古风图禁冷紫、冰蓝月光图禁暖橙）。写词时落进色板限制句或 Negative，不许只写要什么、不写不要什么。
 3. **40 字风格种子（入总述行备选件）**：每份提取末尾蒸馏一段约 40 字的风格种子（媒介＋调色＋光感＋质感一句到底），随提取稿交付；快速套用/轻量改图时可直接前置到提示词开头。种子是速记件，不替代六层全量词——交付级复刻仍走全量提取，种子只管「先把风格定住」。
 4. **五个不可协商特征（入 §2.5 验收）**：建档或提取时列出本图风格上不可让步的 5 个特征（如「暗部偏青、高光只暖在轮廓边、纱料透光发光、背景近黑大面积留暗、细胶片颗粒」），生成后先逐项勾选这 5 条，任一不过先修该项，再进入 §2.5 的逐层比对。
+5. **摄影师风格 DNA 库（查用资产）**：`references/photographer-style-bank.md` 存 39 位摄影师的风格种子/构图/光影/色彩/质感/氛围/五不可协商/英文投喂句/适配题材；用户点名套某位风格或系列图定调时读对应条目，投喂句整段拼进提示词（不提摄影师名字），五不可协商作验收勾选。复刻原图时原图事实优先，本库不覆盖原图审计。
 
 ### 1.8 他线吸收增补（2026-12-05 整合用户转来的另一条反推专线技能包，细则与取舍存 references/absorbed-her-pack-20261205.md）
 1. **出词三层前置**：硬约束写在词后半段等于补充说明——出词先行锁定构图锁（画幅/景别/占比/朝向/机位）→ 静态锁（背景材质与数量、道具定数、投影形态）→ 主体与质感；mode-91 块序不变，但自检加一条：静态锁不得沉底。

@@ -126,6 +126,7 @@ references/
   mj-tone-preset.md               MJ tone presets
   pose-composition-bank.md        Pose & composition bank (numbered, CN/EN)
   dynasty-light-bank.md           Dynasty lighting & rendering bank
+  photographer-style-bank.md      Style DNA bank: 39 photographers (v3.2.0)
   absorbed-*.md                   Absorption records: what was learned from other
                                   methods, what was taken, what was rejected and why
 examples/
